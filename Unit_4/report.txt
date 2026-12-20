@@ -1,0 +1,6 @@
+SERVER LOG REPORT
+Total lines: 20
+Total words: 117
+Total characters: 916
+Severity counts: {'INFO': 12, 'WARNING': 4, 'ERROR': 4}
+Top 5 words: [('2026-12-20', 20), ('info', 12), ('server', 4), ('warning', 4), ('is', 4)]
